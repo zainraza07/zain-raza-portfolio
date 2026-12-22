@@ -8,7 +8,7 @@ The site presents Zain's introduction, education, personal skills, work experien
 
 ## Live site
 
-https://yalmazsultan391.github.io/zain-raza-portfolio/
+https://zainraza07.github.io/zain-raza-portfolio/
 
 ## Contact
 
